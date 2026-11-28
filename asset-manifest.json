@@ -1,16 +1,15 @@
 {
   "files": {
-    "main.css": "/guxc-form/static/css/main.f855e6bc.css",
-    "main.js": "/guxc-form/static/js/main.be4275c2.js",
+    "main.css": "/guxc-form/static/css/main.02357b08.css",
+    "main.js": "/guxc-form/static/js/main.c30daa20.js",
     "static/js/453.8994af9a.chunk.js": "/guxc-form/static/js/453.8994af9a.chunk.js",
-    "static/media/logo.svg": "/guxc-form/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/guxc-form/index.html",
-    "main.f855e6bc.css.map": "/guxc-form/static/css/main.f855e6bc.css.map",
-    "main.be4275c2.js.map": "/guxc-form/static/js/main.be4275c2.js.map",
+    "main.02357b08.css.map": "/guxc-form/static/css/main.02357b08.css.map",
+    "main.c30daa20.js.map": "/guxc-form/static/js/main.c30daa20.js.map",
     "453.8994af9a.chunk.js.map": "/guxc-form/static/js/453.8994af9a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f855e6bc.css",
-    "static/js/main.be4275c2.js"
+    "static/css/main.02357b08.css",
+    "static/js/main.c30daa20.js"
   ]
 }
