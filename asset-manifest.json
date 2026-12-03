@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/guxc-form/static/css/main.e4e038aa.css",
-    "main.js": "/guxc-form/static/js/main.13fb16b1.js",
+    "main.js": "/guxc-form/static/js/main.0a4dc94a.js",
     "index.html": "/guxc-form/index.html",
     "main.e4e038aa.css.map": "/guxc-form/static/css/main.e4e038aa.css.map",
-    "main.13fb16b1.js.map": "/guxc-form/static/js/main.13fb16b1.js.map"
+    "main.0a4dc94a.js.map": "/guxc-form/static/js/main.0a4dc94a.js.map"
   },
   "entrypoints": [
     "static/css/main.e4e038aa.css",
-    "static/js/main.13fb16b1.js"
+    "static/js/main.0a4dc94a.js"
   ]
 }
